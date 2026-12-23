@@ -1,5 +1,7 @@
 # Лабораторная работа 4: Контракты equals, hashCode и HashMap
 
+дата выполнения 01.11.26
+
 Условие: [`assignments/lab04-hash-table.md`](../assignments/lab04-hash-table.md).
 
 Из корня репозитория запустите:
